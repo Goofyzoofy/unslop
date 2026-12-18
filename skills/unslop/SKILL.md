@@ -16,6 +16,7 @@ Most "AI slop" tells are fine on their own. A cream background is fine. An eyebr
 
 ## Routine
 
+0. **Reference first.** Before any design work, collect references (see "Reference first" below).
 1. **Before building.** Read `references/tells.md`. Write one line: the idea of the page, the one typeface pairing, the 1-2 colours that carry it, and which (at most 2) tells you are allowing and why.
 2. **While building.** Reach for the specific thing the brief gives you: its images, its words, its place, its people. Generic structure (hero, three cards, logo wall, FAQ, footer of four columns) is a prompt to ask what *this* brand would show instead.
 3. **After building.** Run the checker, then read the page as a visitor would:
@@ -24,6 +25,17 @@ Most "AI slop" tells are fine on their own. A cream background is fine. An eyebr
    ```
    Exit code 0 = fine, 1 = pile-up (3 or more distinct tells, or any tell in the hero), 2 = usage error. Fix by removing tells in this order: hero first, then those that sit together, then the rest.
 4. **Report** in two lines: which tells remain and why, and what you replaced the others with. Never claim "no slop" from the script alone: it is a regex pass, it misses layout and copy problems.
+
+## Reference first
+
+Never design from memory of what "a good site" looks like; that memory is where the slop comes from. Collect real references first.
+
+1. **Pinterest** for mood, colour, photography, type and poster-style layouts. Search the brief's own words, not "modern website". Use the browser tools; if a pin board will not load, say so and move on.
+2. **Awwwards** for how real sites are built: structure, scroll behaviour, motion, navigation. Use the awwwards MCP tools if available (`search_sites`, `get_site_details`, `shortlist_references`), otherwise browse awwwards.com winners in the brief's category.
+3. Pick **3 to 6** references total, from both sources. Look at the ones that are *different from each other*; five near-identical references is one reference.
+4. For each, write one line: what to take (a decision: "single orange accent on white", "horizontal card strip", "oversized type cropped by the edge") and what to leave. Take decisions, never layouts or assets. Do not copy a site, its images, its copy or its brand marks.
+5. Check the picks against `references/tells.md`. Award-site references often carry tells too (dithering, eyebrows, numbered sections); do not import them just because the reference had them.
+6. Put the reference lines at the top of your plan or the design file (a Figma board, a README), so the team can see where each decision came from. If the user already supplied references, use those first and add only what is missing.
 
 ## Copy rules
 
